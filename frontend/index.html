@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard de ONTs</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Dashboard de ONTs (ZTE & Huawei)</h1>
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Pesquisar SN, Porta, Status...">
+        </div>
+        <button id="syncButton">Sincronizar Dados dos Arquivos</button>
+    </header>
+
+    <main>
+        <div id="loading" class="hidden">Carregando...</div>
+        <div id="tableContainer">
+            </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

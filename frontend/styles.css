@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+#syncButton {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+#syncButton:hover {
+    background-color: #0056b3;
+}
+
+#syncButton:disabled {
+    background-color: #aaa;
+    cursor: not-allowed;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f8f8f8;
+    color: #555;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.state-working,
+.state-online {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.state-OffLine,
+.state-offline {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.state-DyingGasp {
+    color: #fd7e14;
+    font-weight: bold;
+}
+
+#loading {
+    font-size: 1.2em;
+    text-align: center;
+    padding: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap; 
+}
+
+h1 {
+    color: #333;
+    flex-basis: 100%; 
+    margin-bottom: 10px;
+}
+
+.search-container {
+    flex-grow: 1; 
+    margin-right: 20px;
+    display: flex;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
